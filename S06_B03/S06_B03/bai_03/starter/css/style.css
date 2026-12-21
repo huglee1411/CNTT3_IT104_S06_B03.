@@ -1,0 +1,45 @@
+/* Quy tắc khởi đầu (giữ nguyên để không mất phông và màu chữ) */
+body {
+  font-family: "Be Vietnam Pro", "Noto Sans", system-ui, -apple-system, sans-serif;
+  background-color: #faf7fc;
+  color: #241733;
+  line-height: 1.6;
+}
+
+.site-name {
+  font-weight: 700;
+  color: #3a1f5d;
+}
+
+nav a {
+  color: #3a1f5d;
+  text-decoration: none;
+}
+
+h2 {
+  color: #2e184b;
+}
+
+footer {
+  color: #4f3d66;
+}
+
+/* Khối tiêu đề lớn (Hero) theo thiet_ke.md */
+.hero {
+  background-color: #4b2a75;
+  padding: 40px 24px;
+  border-radius: 16px;
+  text-align: center;
+}
+
+.hero-title {
+  font-family: "Be Vietnam Pro", "Noto Sans", system-ui, -apple-system, sans-serif;
+  font-size: 32px;
+  line-height: 1.2;
+  color: #ffffff;
+}
+
+.hero-subtitle {
+  font-size: 18px;
+  color: #e7dcf4;
+}
